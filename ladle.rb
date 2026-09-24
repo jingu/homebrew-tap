@@ -5,21 +5,21 @@
 class Ladle < Formula
   desc "Edit cloud storage files with your local editor"
   homepage "https://github.com/jingu/ladle"
-  version "1.10.1"
+  version "1.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jingu/ladle/releases/download/v1.10.1/ladle_1.10.1_darwin_amd64.tar.gz"
-      sha256 "02e6aeb1678da2f289aa018e943ffa540247fd4e7bee729d6ff779110c5b2409"
+      url "https://github.com/jingu/ladle/releases/download/v1.11.0/ladle_1.11.0_darwin_amd64.tar.gz"
+      sha256 "f0c245b794e2232c55d3483d5c6d567f0e26368eb508850c0fd6fd57c3fc101c"
 
       define_method(:install) do
         bin.install "ladle"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jingu/ladle/releases/download/v1.10.1/ladle_1.10.1_darwin_arm64.tar.gz"
-      sha256 "2f89066471efefffdc2549c9c81ea3d2fa4ca17987fb70be9f4ab77f470348a7"
+      url "https://github.com/jingu/ladle/releases/download/v1.11.0/ladle_1.11.0_darwin_arm64.tar.gz"
+      sha256 "b0f137a5d7ab64a90df1c06cc31bae5ce802288d5514fdff6202ae9bfae5b609"
 
       define_method(:install) do
         bin.install "ladle"
@@ -29,15 +29,15 @@ class Ladle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jingu/ladle/releases/download/v1.10.1/ladle_1.10.1_linux_amd64.tar.gz"
-      sha256 "04610193ebaeda7b6e2c40f9b12b54f4ab449f3af7e1326be985cc168864aca4"
+      url "https://github.com/jingu/ladle/releases/download/v1.11.0/ladle_1.11.0_linux_amd64.tar.gz"
+      sha256 "8194f8d08b4452a0c5f275bc5a161398a9fddc7d0352d475dcc626d1914b1170"
       define_method(:install) do
         bin.install "ladle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jingu/ladle/releases/download/v1.10.1/ladle_1.10.1_linux_arm64.tar.gz"
-      sha256 "04dda7b7e8a8d1b64e961c18a8cd53596ef452f4e0757c5e04568a53db842d08"
+      url "https://github.com/jingu/ladle/releases/download/v1.11.0/ladle_1.11.0_linux_arm64.tar.gz"
+      sha256 "e948b7f884d6d3a93916e69aab89849efae87814cc2f743ecacca86a6572c273"
       define_method(:install) do
         bin.install "ladle"
       end
